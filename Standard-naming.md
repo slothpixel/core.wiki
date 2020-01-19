@@ -1,0 +1,1 @@
+Standard naming is used by Slothpixel to create an unified naming convention for Hypixel minigames.
