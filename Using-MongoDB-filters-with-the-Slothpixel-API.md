@@ -1,3 +1,7 @@
+# ⚠️ The information described in this page is no longer relevant, as MongoDB is no longer used by Slothpixel
+
+***
+
 # Using MongoDB filters with the Slothpixel API
 In the following example we use advanced queries for auctions. The same  filter syntax can
 however be used for the dynamic leaderboard endpoint as well.
@@ -48,7 +52,6 @@ Now the next step isn't necessary but it makes the query look prettier and also 
  In javascript we can use the `encodeURI()` function for the URL encoding. After passing our query JSON string to the encode function it looks like this:
 ```
 %7B%22starting_bid%22:%7B%22$lte%22:500%7D,%22item.attributes.enchantments.sharpness%22:%7B%22$gt%22:3%7D,%22$or%22:%5B%7B%22item.attributes.origin%22:%7B%22$eq%22:%22DARK_AUCTION%22%7D%7D,%7B%22item.attributes.origin%22:%7B%22$eq%22:%22SHOP_PURCHASE%22%7D%7D%5D%7D
-
 
 ```
 
